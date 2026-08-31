@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightblue;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+}
+
+
+/* Chatbot */
+
+.chatbot {
+    width: 400px;
+    background-color: white;
+
+    border-radius: 15px;
+
+    box-shadow: 0 5px 20px gray;
+
+    overflow: hidden;
+}
+
+
+/* Header */
+
+.chat-header {
+    background-color: blue;
+    color: white;
+
+    padding: 20px;
+
+    text-align: center;
+}
+
+.chat-header h2 {
+    margin-bottom: 5px;
+}
+
+.chat-header p {
+    font-size: 14px;
+}
+
+
+/* Chat Box */
+
+.chat-box {
+    height: 350px;
+
+    padding: 20px;
+
+    background-color: #f4f4f4;
+
+    overflow-y: auto;
+}
+
+
+/* Bot Message */
+
+.bot-message {
+    background-color: white;
+
+    padding: 12px;
+
+    margin-bottom: 15px;
+
+    border-radius: 10px;
+
+    width: 75%;
+
+    box-shadow: 0 2px 5px lightgray;
+}
+
+
+/* User Message */
+
+.user-message {
+    background-color: lightblue;
+
+    padding: 12px;
+
+    margin-bottom: 15px;
+
+    border-radius: 10px;
+
+    width: 75%;
+
+    margin-left: auto;
+}
+
+
+/* Input Area */
+
+.chat-input {
+    display: flex;
+
+    padding: 15px;
+
+    background-color: white;
+
+    border-top: 1px solid lightgray;
+}
+
+
+/* Input */
+
+.chat-input input {
+    flex: 1;
+
+    padding: 12px;
+
+    border: 1px solid gray;
+
+    border-radius: 20px;
+
+    outline: none;
+}
+
+
+/* Send Button */
+
+.chat-input button {
+    background-color: blue;
+
+    color: white;
+
+    border: none;
+
+    padding: 10px 20px;
+
+    margin-left: 10px;
+
+    border-radius: 20px;
+
+    cursor: pointer;
+}
+
+
+/* Button Hover */
+
+.chat-input button:hover {
+    background-color: darkblue;
+}

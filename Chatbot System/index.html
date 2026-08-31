@@ -1,0 +1,48 @@
+ <!DOCTYPE html>
+<html>
+
+<head>
+    <title>Simple Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="chatbot">
+
+        <!-- Chatbot Header -->
+        <div class="chat-header">
+            <h2>🤖 My Chatbot</h2>
+            <p>Online</p>
+        </div>
+
+        <!-- Chat Messages -->
+        <div class="chat-box" id="chatBox">
+
+            <div class="bot-message">
+                Hello! 👋 How can I help you?
+            </div>
+
+        </div>
+
+        <!-- Input Area -->
+        <div class="chat-input">
+
+            <input 
+                type="text" 
+                id="userInput"
+                placeholder="Type your message..."
+            >
+
+            <button onclick="sendMessage()">Send</button>
+
+        </div>
+
+    </div>
+
+    <!-- Connect JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
